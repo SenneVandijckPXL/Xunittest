@@ -1,0 +1,16 @@
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\bin\Debug\net8.0\StudentManager.Infrastructure.deps.json
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\bin\Debug\net8.0\StudentManager.Infrastructure.dll
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\bin\Debug\net8.0\StudentManager.Infrastructure.pdb
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\bin\Debug\net8.0\StudentManager.Domain.dll
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\bin\Debug\net8.0\StudentManager.Domain.pdb
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\StudentManager.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\StudentManager.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\StudentManager.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\StudentManager.Infrastructure.AssemblyInfo.cs
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\StudentManager.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\StudentManager.Infrastructure.sourcelink.json
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\StudentM.11EA557D.Up2Date
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\StudentManager.Infrastructure.dll
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\refint\StudentManager.Infrastructure.dll
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\StudentManager.Infrastructure.pdb
+C:\Users\senne\source\repos\labo-wpf-SenneVandijckPXL\wpf\StudentManager\StudentManager.Infrastructure\obj\Debug\net8.0\ref\StudentManager.Infrastructure.dll
